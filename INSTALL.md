@@ -21,7 +21,9 @@ vibeask --version
 ```
 
 The formula in https://github.com/vibeask/homebrew-tap installs this
-release's binary for your machine. Homebrew checks the download against the
+release's binary for your machine. After an upgrade, macOS may ask once
+whether `vibeask` may use its saved sign-in in the keychain: choose Always
+Allow, or sign in again with `vibeask auth login`. Homebrew checks the download against the
 SHA-256 in the formula, which each release writes from its signed
 `SHA256SUMS`. Update with `brew upgrade vibeask`. To check the release
 signature yourself, use the steps below instead.
